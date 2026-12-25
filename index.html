@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -157,4 +156,269 @@
       flex: 0 0 88%;
       scroll-snap-align: center;
       border-radius: 14px;
-      overflow:
+      overflow: hidden;
+      border: 1px solid rgba(255, 50, 75, 0.35);
+      background: rgba(15, 0, 3, 0.75);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.65);
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* Proporción 16:9 */
+      height: 0;
+    }
+
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Apartado de Noticias / Novedades */
+    .news-section {
+      margin-top: 30px;
+      text-align: left;
+    }
+
+    .news-card {
+      width: 100%;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+      border-radius: 14px;
+      background: rgba(140, 0, 20, 0.22);
+      border: 1px solid rgba(255, 50, 75, 0.35);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    .news-date {
+      font-size: 0.72rem;
+      color: rgba(255, 160, 175, 0.75);
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    .news-headline {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ff4d5e;
+      text-shadow: 0 0 8px rgba(255, 30, 55, 0.45);
+      margin-bottom: 6px;
+    }
+
+    .news-body {
+      font-size: 0.86rem;
+      color: #ffdfe3;
+      line-height: 1.5;
+    }
+
+    .news-image {
+      width: 100%;
+      max-height: 260px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-top: 12px;
+      border: 1px solid rgba(255, 50, 75, 0.3);
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 0.75rem;
+      color: rgba(255, 200, 205, 0.45);
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Fondo de agua roja con burbujas -->
+  <canvas id="water-bg"></canvas>
+  <div class="vignette"></div>
+
+  <div class="container">
+
+    <!-- ====================================================== -->
+    <!-- 1. EDITA AQUÍ TU FOTO, NOMBRE Y BIO                    -->
+    <!-- ====================================================== -->
+    <img src="https://via.placeholder.com/150/3d0008/ff4d5e?text=A" alt="abiintheabbys" class="avatar">
+    <h1>abiintheabbys</h1>
+    <p class="bio">real life</p>
+
+
+    <!-- ====================================================== -->
+    <!-- 2. EDITA AQUÍ LOS ENLACES DE TUS REDES                 -->
+    <!-- Orden exacto: YouTube, TikTok, Instagram, X, Snapchat, Tumblr, VSCO -->
+    <!-- Solo cambia lo que está dentro de href="..."           -->
+    <!-- ====================================================== -->
+    <div class="social-row">
+
+      <!-- YouTube -->
+      <a href="https://youtube.com/@TU_CANAL" target="_blank" class="social-icon" title="YouTube">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+
+      <!-- TikTok -->
+      <a href="https://tiktok.com/@TU_USUARIO" target="_blank" class="social-icon" title="TikTok">
+        <i class="fa-brands fa-tiktok"></i>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://instagram.com/TU_USUARIO" target="_blank" class="social-icon" title="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <!-- X (antes Twitter) -->
+      <a href="https://x.com/TU_USUARIO" target="_blank" class="social-icon" title="X">
+        <i class="fa-brands fa-x-twitter"></i>
+      </a>
+
+      <!-- Snapchat -->
+      <a href="https://snapchat.com/add/TU_USUARIO" target="_blank" class="social-icon" title="Snapchat">
+        <i class="fa-brands fa-snapchat"></i>
+      </a>
+
+      <!-- Tumblr -->
+      <a href="https://www.tumblr.com/TU_USUARIO" target="_blank" class="social-icon" title="Tumblr">
+        <i class="fa-brands fa-tumblr"></i>
+      </a>
+
+      <!-- VSCO -->
+      <a href="https://vsco.co/TU_USUARIO" target="_blank" class="social-icon" title="VSCO">
+        <i class="fa-solid fa-camera-retro"></i>
+      </a>
+
+    </div>
+
+
+    <!-- ====================================================== -->
+    <!-- 3. EDITA AQUÍ TUS VIDEOS DE YOUTUBE                    -->
+    <!-- Cambia solo el código después de /embed/               -->
+    <!-- ====================================================== -->
+    <p class="section-title"><i class="fa-brands fa-youtube"></i> &nbsp;últimos videos</p>
+    <div class="carousel-wrapper">
+
+      <!-- VIDEO 1 -->
+      <div class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            title="Video 1"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <!-- VIDEO 2 -->
+      <div class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            title="Video 2"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <!-- VIDEO 3 -->
+      <div class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            title="Video 3"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- ====================================================== -->
+    <!-- 4. EDITA AQUÍ TUS NOTICIAS / NOVEDADES                 -->
+    <!-- Para agregar otra noticia, copia desde <div class="news-card"> hasta </div> -->
+    <!-- ====================================================== -->
+    <div class="news-section">
+      <p class="section-title"><i class="fa-regular fa-newspaper"></i> &nbsp;novedades</p>
+
+      <!-- NOTICIA 1 -->
+      <div class="news-card">
+        <p class="news-date">25 DIC 2026 · 17:30</p>
+        <p class="news-headline">nuevo video este viernes</p>
+        <p class="news-body">estoy trabajando en el próximo proyecto. gracias por estar aquí.</p>
+
+        <!-- IMAGEN OPCIONAL: para mostrar una foto, borra las etiquetas <!-- y --> de la línea de abajo y pon el nombre o link de tu imagen -->
+        <!-- <img src="mi-imagen.jpg" alt="noticia" class="news-image"> -->
+      </div>
+
+      <!--
+      PLANTILLA PARA NUEVA NOTICIA (quita <!-- y -- > para activarla):
+      <div class="news-card">
+        <p class="news-date">01 ENE 2027 · 12:00</p>
+        <p class="news-headline">título de la noticia</p>
+        <p class="news-body">escribe aquí el anuncio o novedad.</p>
+        <img src="mi-imagen.jpg" alt="noticia" class="news-image">
+      </div>
+      -->
+    </div>
+
+    <footer>© 2026 abiintheabbys</footer>
+  </div>
+
+  <!-- Script de burbujas rojas (NO hace falta tocar nada aquí) -->
+  <script>
+    const canvas = document.getElementById('water-bg');
+    const ctx = canvas.getContext('2d');
+    let bubbles = [];
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    for (let i = 0; i < 38; i++) {
+      bubbles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 4 + 1.2,
+        speed: Math.random() * 0.45 + 0.15,
+        drift: Math.random() * 0.4 - 0.2,
+        alpha: Math.random() * 0.25 + 0.06
+      });
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      for (const b of bubbles) {
+        b.y -= b.speed;
+        b.x += Math.sin(b.y * 0.015) * 0.25 + b.drift * 0.2;
+
+        if (b.y < -10) {
+          b.y = canvas.height + 10;
+          b.x = Math.random() * canvas.width;
+        }
+
+        ctx.beginPath();
+        ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 80, 95, ${b.alpha})`;
+        ctx.fill();
+        ctx.strokeStyle = `rgba(255, 160, 170, ${b.alpha * 0.9})`;
+        ctx.lineWidth = 0.7;
+        ctx.stroke();
+      }
+      requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+
+</body>
+</html>
